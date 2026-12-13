@@ -1,1 +1,0 @@
-The password for the RAR archive is  mdvrpb2026
